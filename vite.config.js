@@ -10,6 +10,7 @@ export default defineConfig({
   },
   plugins: [
     react(),
-    babel({ presets: [reactCompilerPreset()] })
+    babel({ presets: [reactCompilerPreset()] }),
   ],
+   base: '/https://github.com/WOODEN5730/chord-generator'
 })
