@@ -12,5 +12,5 @@ export default defineConfig({
     react(),
     babel({ presets: [reactCompilerPreset()] }),
   ],
-   base: '/https://github.com/WOODEN5730/chord-generator'
+   base: '/chord-generator'
 })
