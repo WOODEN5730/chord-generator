@@ -2,8 +2,8 @@
 import React, { useState } from "react";
 
 function ChordGenerator() {
-  const [root, setRoot] = useState("C");
-  const [type, setType] = useState("Major");
+const [root, setRoot] = useState("C");
+const [type, setType] = useState("Major");
 
   const notes = {
     C: 60,
